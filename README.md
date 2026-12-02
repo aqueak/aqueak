@@ -47,7 +47,13 @@
 
 </div>
 
-![snake animation](https://github.com/<seu user name>/<seu user name>/blob/output/github-contribution-grid-snake2.svg)
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/aqueak/aqueak/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Animation"/>
+
+</div>
+
 
 
 
