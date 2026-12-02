@@ -48,11 +48,15 @@
 </div>
 
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aqueak/aqueak/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Animation"/>
+## CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/aqueak/aqueak/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
+
 
 
 
