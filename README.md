@@ -51,7 +51,6 @@
 
 <div align="center">
 
-## CONTRIBUTION SNAKE
 
 <img src="https://raw.githubusercontent.com/aqueak/aqueak/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
